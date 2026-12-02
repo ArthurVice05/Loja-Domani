@@ -1,4 +1,4 @@
-# Urban Select
+# Loja Domani
 
 Vitrine premium de moda urbana e casual, construída com React, TypeScript, Vite, Tailwind CSS e Framer Motion.
 

@@ -1,4 +1,9 @@
-@import "tailwindcss";
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:opsz,wght@5..1200,700;5..1200,800;5..1200,900&display=swap');
+@import "tailwindcss";
 @theme { --font-display: 'Playfair Display', Georgia, serif; --font-sans: 'Manrope', system-ui, sans-serif; }
 html { scroll-behavior: smooth; } body { margin:0; background:#f7f7f4; color:#10130f; } * { box-sizing:border-box; } a { text-decoration:none; } button, a { -webkit-tap-highlight-color: transparent; } button { cursor:pointer; } .hero-bg { background: linear-gradient(90deg,#10130f 20%,rgba(16,19,15,.35) 90%), url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1600&q=85') center/cover; } .eyebrow { font-family:'DM Mono',monospace; font-size:.68rem; font-weight:500; letter-spacing:.16em; text-transform:uppercase; color:#66755d; } @media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; scroll-behavior:auto!important; } }
+article.group { transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease; }
+article.group:hover { transform: translateY(-7px); box-shadow: 0 24px 56px rgba(28,34,24,.13); border-color:#c8c0ab; }
+article.group img { background:#eae9e4; }
+:focus-visible { outline:3px solid #b99b5b; outline-offset:3px; }
+@media (prefers-reduced-motion: reduce) { article.group:hover { transform:none; } }
